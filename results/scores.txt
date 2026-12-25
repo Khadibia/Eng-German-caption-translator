@@ -1,0 +1,13 @@
+Direction: English -> German
+Checkpoint: C:\Users\kadib\Desktop\transformer_translator\artifacts\best_checkpoint.pt
+Best epoch: 8
+Best validation loss: 1.864618
+Epoch 1 validation loss: 3.285152
+Validation BLEU: 34.74
+Validation chrF: 59.19
+Test BLEU: 33.27
+Test chrF: 59.49
+Validation examples: 1014
+Test examples: 1000
+Unique test outputs (of 1000): 1000
+Dropped training pairs: 6

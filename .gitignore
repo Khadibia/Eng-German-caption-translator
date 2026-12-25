@@ -1,0 +1,8 @@
+artifacts/
+outputs/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+spec.md
+*.pt

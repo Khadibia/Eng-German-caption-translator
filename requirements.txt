@@ -1,0 +1,7 @@
+torch==2.13.0+cu126
+datasets==4.8.4
+sentencepiece==0.2.1
+sacrebleu==2.6.0
+matplotlib==3.10.7
+pytest==9.0.1
+numpy==1.26.4
